@@ -11,7 +11,6 @@ A passable card would be a Nvidia GTX1060 or above, or an AMD RX580 or above
 |                 |Nvidia    |     AMD|
 |-----------------|----------|--------|
 |recommended      | GTX 1060 | RX 580 |
-
 |May be passable  | GTX 1050 ti | RX 480 |
 
 
