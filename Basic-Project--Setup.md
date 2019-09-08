@@ -17,3 +17,6 @@ A passable card would be a Nvidia GTX1060 or above, or an AMD RX580 or above
 Microsoft's spec recommendations:
 [System Requirements](https://support.microsoft.com/en-gb/help/4039260/windows-10-mixed-reality-pc-hardware-guidelines)
 
+## Visual Studio packages
+
+
