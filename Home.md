@@ -3,7 +3,7 @@ Welcome to the PhotonTutorial320 wiki!
 > The project is currently in development but I will updating regularly.
 
 ## Avatars with MRTK camera functionality.
-This is in the MRTKAdapted branch of this project.
+This is in the MRTKAdapted branch of this project. UPDATE: this will very shortly be in the master branch.
 
 Because it contains modified versions of the Photon 2 Tutorial scripts, the relevant Launcher and Room Scenes are called VR<sceneName> so they can be distinguished from the original.
 
